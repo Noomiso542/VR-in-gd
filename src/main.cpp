@@ -17,13 +17,10 @@ using namespace geode::prelude;
 void ensureOpenVRLoaded() {
     if (GetModuleHandleW(L"openvr_api.dll") != nullptr) return;
 
-    auto gameDir = dirs::getGameDir();
-    auto targetDll = gameDir / "openvr_api.dll";
     auto modDir = dirs::getGeodeDir() / "unzipped" / Mod::get()->getID();
     auto resDir = Mod::get()->getResourcesDir();
 
-    std::array<std::filesystem::path, 5> candidates = {
-        targetDll,
+    std::array<std::filesystem::path, 4> candidates = {
         modDir / "openvr_api.dll",
         modDir / "resources" / "openvr_api.dll",
         resDir / "openvr_api.dll",
@@ -32,10 +29,6 @@ void ensureOpenVRLoaded() {
 
     for (const auto& src : candidates) {
         if (std::filesystem::exists(src)) {
-            if (src != targetDll && !std::filesystem::exists(targetDll)) {
-                std::error_code ec;
-                std::filesystem::copy_file(src, targetDll, std::filesystem::copy_options::overwrite_existing, ec);
-            }
             if (LoadLibraryW(src.c_str()) != nullptr) {
                 log::info("[VR Mode] Loaded openvr_api.dll from {}", src.string());
                 return;
@@ -44,6 +37,7 @@ void ensureOpenVRLoaded() {
     }
     log::error("[VR Mode] Could not find openvr_api.dll in {}", modDir.string());
 }
+
 
 $execute{
     ensureOpenVRLoaded();

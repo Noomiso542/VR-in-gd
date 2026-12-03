@@ -19,4 +19,4 @@ Play **Geometry Dash** in Virtual Reality using **SteamVR (OpenVR)**! Supports *
 - **F10:** Recenter Head View
 
 ## Setup Note
-Make sure **SteamVR** is running before activating VR Mode. If `openvr_api.dll` is not bundled, place it in your Geometry Dash root folder next to `GeometryDash.exe`.
+Make sure **SteamVR** is running before activating VR Mode. All required OpenVR libraries are bundled automatically with the mod.

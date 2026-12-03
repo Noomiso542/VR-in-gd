@@ -7,7 +7,14 @@
 	"name": "VR Mode",
 	"version": "v1.0.0",
 	"developer": "Noomiso",
-	"description": "vr mode in gd! play to gd is vr. meta quest and htc vive. ivry,pcvr! pls paste open_api_dll put the file in the folder where GeometryDash.exe is located.",
+	"description": "Play Geometry Dash in VR! Supports Meta Quest, HTC Vive, iVRy, and PCVR.",
+	"links": {
+		"source": "https://github.com/Noomiso542/VR-in-gd"
+	},
+	"tags": [
+		"enhancement",
+		"gameplay"
+	],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
