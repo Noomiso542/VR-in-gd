@@ -5,7 +5,7 @@
 	},
 	"id": "noomiso.vr-mode",
 	"name": "VR Mode",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "Noomiso",
 	"description": "Play Geometry Dash in VR! Supports Meta Quest, HTC Vive, iVRy, and PCVR.",
 	"links": {

@@ -1,4 +1,4 @@
-# 1.0.0
+# 1.0.1
 - Initial release of **VR Mode** for Geometry Dash 2.2081!
 - Added full **SteamVR (OpenVR)** support with real-time OpenGL frame submission and head tracking.
 - Added **3D VR (Stereo Depth)**, **2D Cinema**, and **First-Person VR** camera modes.
