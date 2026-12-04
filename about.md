@@ -1,22 +1,12 @@
-# VR Mode
+Play Geometry Dash in Virtual Reality via SteamVR (OpenVR). Supports HTC Vive, Meta Quest, and PC VR streaming tools like ALVR, iVRy, or Virtual Desktop.
 
-Play **Geometry Dash** in Virtual Reality using **SteamVR (OpenVR)**! Supports **HTC Vive**, **Meta Quest**, and PC VR emulators (Driver4VR, iVRy, ALVR, Virtual Desktop).
+Includes full stereoscopic VR output, head tracking with instant recentering, haptic feedback, and native controller input mapping.
 
-## Features
-- **3D VR & 2D Cinema Modes:** Switch between stereoscopic 3D depth and a giant virtual cinema screen.
-- **First-Person VR Mode:** Experience levels directly from your icon's perspective with head-look support.
-- **Head Tracking:** Look around levels naturally with instant view recentering.
-- **Full Controller Support:** Native input mapping for **HTC Vive** and **Meta Quest** controllers (Trigger / Touchpad / A to jump & hold, Menu / Grip to pause).
-- **Safe SteamVR Detection:** Automatically connects when SteamVR is running without force-launching it when closed.
-
-## Hotkeys
-- **F1:** Open / Close VR Settings Menu
-- **F2:** Emergency VR Exit (instant shutdown)
-- **F3:** Toggle Screen Mode (**3D VR** / **2D Cinema**)
-- **F4:** Toggle **First-Person VR Mode**
-- **F7 / F8:** Decrease / Increase Screen Zoom
-- **F9:** Cycle Controller Profile (**Auto** / **HTC Vive** / **Meta Quest**)
-- **F10:** Recenter Head View
-
-## Setup Note
-Make sure **SteamVR** is running before activating VR Mode. All required OpenVR libraries are bundled automatically with the mod.
+Controls:
+- Trigger / Touchpad / A: Jump and hold
+- Menu / Grip: Pause game
+- F1: Open VR Settings menu
+- F2: Emergency VR shutdown
+- F7 / F8: Zoom in / out
+- F9: Cycle controller profile (Auto / HTC Vive / Meta Quest)
+- F10: Recenter headset view

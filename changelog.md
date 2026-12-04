@@ -1,7 +1,11 @@
+# 1.0.2
+- Temporarily removed experimental First-Person, 2D Cinema, and laser pointer modes for further rework.
+- Kept a single stable stereoscopic VR mode with head tracking and controller support.
+- Fixed menu button texture rendering when VR is active.
+- Reorganized the codebase into separate modules and native Geode settings.
+
 # 1.0.1
-- Initial release of **VR Mode** for Geometry Dash 2.2081!
-- Added full **SteamVR (OpenVR)** support with real-time OpenGL frame submission and head tracking.
-- Added **3D VR (Stereo Depth)**, **2D Cinema**, and **First-Person VR** camera modes.
-- Added native controller input support for **HTC Vive** and **Meta Quest** (Jump, Hold, and Pause).
-- Added in-game **VR Settings Menu (`F1`)** and quick hotkeys (`F1`–`F10`), including instant emergency exit (`F2`).
-- Bundled `openvr_api.dll` via Geode library resources.
+- Initial SteamVR release with 3D VR, 2D Cinema, First-Person mode, head tracking, and controller support.
+
+ # 1.0.0
+- Initial SteamVR release with head tracking, controller input, and first-person mode.
