@@ -34,5 +34,8 @@
 				"slider-step": 0.05
 			}
 		}
+	},
+	"links": {
+		"source": "https://github.com"
 	}
 }
